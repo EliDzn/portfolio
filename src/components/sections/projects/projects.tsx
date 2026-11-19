@@ -15,7 +15,7 @@ export default function Projects() {
           variant="h2"
           className="uppercase mb-4 text-center w-full col-span-full"
         >
-          Curated Work
+          Selected Work
         </Text>
 
         <ProjectGrid>

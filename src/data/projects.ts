@@ -47,7 +47,7 @@ export const projects: Project[] = [
     },
     liveSiteUrl: "https://resume-builder-v2-elidizon.vercel.app/",
     meta: {
-      discipline: ["Web Design", "Fullstack Web Development"],
+      discipline: ["Web Design", "Web Development"],
       role: ["Designer", "Developer"],
       dates: {
         startDate: "September 2026",
@@ -99,7 +99,7 @@ export const projects: Project[] = [
     },
     liveSiteUrl: "https://www.usttechsoc.org/",
     meta: {
-      discipline: ["UI/UX Design", "Web Design", "Design Systems"],
+      discipline: ["Web Design", "Design Systems"],
       role: ["Executive Associate to the Director for UI/UX Design"],
       dates: {
         startDate: "October 2025",

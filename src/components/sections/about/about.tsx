@@ -79,13 +79,19 @@ export default function About() {
             >
               Bio
             </Text>
-
-            <Text variant="body-md">
-              PH-based, nocturnal developer who bridges design and engineering
-              to create user-facing and internal web experiences that are
-              intuitive, refined, and brought to life through thoughtful
-              interaction.
-            </Text>
+            <div className="flex flex-col gap-3">
+              <Text variant="body-md">
+                AI-native, nocturnal developer who bridges design and
+                engineering to create user-facing and internal web experiences
+                that are intuitive, refined, and brought to life through
+                thoughtful interaction.
+              </Text>
+              <Text variant="body-md">
+                Understands application architecture, performance optimization,
+                automated testing, persistence, API integration, and user
+                experience
+              </Text>
+            </div>
           </section>
 
           <section>
