@@ -11,11 +11,11 @@ const geistSans = Geist({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://elidizon.vercel.app/"),
-  title: "Eli Dizon | Fullstack Developer & Design Engineer",
+  title: "Eli Dizon",
   description:
     "Fullstack developer and computer science graduate, fluent between design and code, building digital experiences end-to-end with React, TypeScript, and UI/UX expertise",
   openGraph: {
-    title: "Eli Dizon | Fullstack Developer & Design Engineer",
+    title: "Eli Dizon",
     description:
       "Fullstack developer and computer science graduate, fluent between design and code, building digital experiences end-to-end with React, TypeScript, and UI/UX expertise",
     type: "website"

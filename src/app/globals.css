@@ -2,7 +2,7 @@
 
 @layer base {
   html {
-    font-size: 16px;
+    font-size: 100%;
     scrollbar-gutter: stable;
     scroll-behavior: smooth;
   }
@@ -51,7 +51,6 @@
 }
 
 @theme inline {
-
   --font-sans: var(--font-geist-sans), Helvetica, sans-serif;
 
   /* Colors */
@@ -59,7 +58,7 @@
   --color-foreground: var(--foreground);
 
   --color-muted-foreground: var(--muted-foreground);
-  --color-subtle-foreground:var(--subtle-foreground);
+  --color-subtle-foreground: var(--subtle-foreground);
 
   --color-accent: var(--accent);
   --color-accent-hover: var(--accent-hover);
@@ -123,7 +122,7 @@
   --text-h4-desktop--line-height: 2.3125rem;
 
   /* Body-lg */
-  --text-body-lg-mobile: 1rem;
+  --text-body-lg-mobile: 1.125rem;
   --text-body-lg-tablet: 1.25rem;
   --text-body-lg-desktop: 1.375rem;
 

@@ -14,33 +14,50 @@ export default function Contact() {
 
           <Text variant="body-lg">
             Want to collaborate with me or share an idea? Send me a message on
-            any of these:
+            any of these channels:
           </Text>
         </div>
 
-        <div className="text-end flex flex-col gap-1">
-          <a
-            href="mailto:elialeandro.dizon@gmail.com"
-            className="text-body-md-desktop"
-          >
-            Email
-          </a>
-          <a
-            href="https://linkedin.com/in/eli-dizon"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-body-md-desktop"
-          >
-            LinkedIn
-          </a>
-          <a
-            href="https://github.com/EliDzn"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-body-md-desktop"
-          >
-            GitHub
-          </a>
+        <div className="felx place-items-end">
+          <div className="text-end flex flex-col gap-4">
+            <div className="flex flex-col gap-0 items-end">
+              <Text variant="body-md" className="font-semibold">
+                Email
+              </Text>
+              <a
+                href="mailto:elialeandro.dizon@gmail.com"
+                className="text-body-lg-mobile md:text-body-lg-tablet lg:text-body-lg-desktop w-fit"
+              >
+                elialeandro.dizon@gmail.com
+              </a>
+            </div>
+            <div className="flex flex-col gap-0 items-end">
+              <Text variant="body-md" className="font-semibold">
+                LinkedIn
+              </Text>
+              <a
+                href="https://linkedin.com/in/eli-dizon"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-body-lg-mobile md:text-body-lg-tablet lg:text-body-lg-desktop"
+              >
+                linkedin.com/in/eli-dizon
+              </a>
+            </div>
+            <div className="flex flex-col gap-0 items-end">
+              <Text variant="body-md" className="font-semibold">
+                Github
+              </Text>
+              <a
+                href="https://github.com/EliDzn"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-body-lg-mobile md:text-body-lg-tablet lg:text-body-lg-desktop"
+              >
+                github.com/EliDzn
+              </a>
+            </div>
+          </div>
         </div>
       </div>
     </section>
